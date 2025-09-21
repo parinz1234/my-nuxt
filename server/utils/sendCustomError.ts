@@ -8,7 +8,7 @@ export function sendCustomError(event: H3Event, error: H3Error | Error, debug = 
         statusCode,
         statusMessage,
         errorCode: (error as H3Error).errorCode || 'UNKNOWN_ERROR',
-        message: error.message,
+        message: error.message || undefined,
         stack: debug && error.stack ? error.stack : undefined,
     };
 
