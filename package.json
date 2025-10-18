@@ -11,7 +11,14 @@
   },
   "dependencies": {
     "nuxt": "^3.14.1592",
+    "pinia": "^3.0.3",
     "vue": "latest",
     "vue-router": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.18",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.13"
   }
 }
